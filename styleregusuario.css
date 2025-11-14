@@ -1,0 +1,15 @@
+/* Ajustes específicos para formulario de registro */
+.login-container { max-width: 520px; }
+.role-select { padding: 10px; border: 1px solid #ddd; border-radius: 5px; width: 100%; background: white; }
+.error { color: #b00020; font-size: 14px; margin-top: 8px; display: none; }
+.actions { display: flex; gap: 10px; margin-top: 20px; }
+.link-button { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+
+#email {
+   width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+
+}
